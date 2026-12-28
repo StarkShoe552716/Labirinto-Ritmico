@@ -1,2 +1,2 @@
-# Labirinto-R-tmico
+# Labirinto-Ritmico
 Meu joguinho:)
